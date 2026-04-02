@@ -1,1 +1,191 @@
-/* You can add global styles to this file, and also import other style files */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family:
+        system-ui,
+        -apple-system,
+        'Segoe UI',
+        Roboto,
+        'Helvetica Neue',
+        Arial,
+        sans-serif;
+    line-height: 1.6;
+    color: #1a1a1a;
+    -webkit-font-smoothing: antialiased;
+}
+
+section {
+    margin-bottom: clamp(1.5rem, 4vw, 2.5rem);
+}
+
+ul {
+    list-style-type: none;
+}
+
+ul li {
+    margin: 10px 0;
+}
+
+h2 {
+    font-size: clamp(1.35rem, 3vw, 1.65rem);
+    color: #1e293b;
+    font-weight: 700;
+}
+
+h3 {
+    font-size: clamp(1rem, 2.2vw, 1.15rem);
+    color: #334155;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+@media print {
+    * {
+        -webkit-print-color-adjust: economy !important;
+        print-color-adjust: economy !important;
+        box-shadow: none !important;
+    }
+
+    body {
+        background: #fff !important;
+        color: #000 !important;
+    }
+
+    .app-layout {
+        background: #fff !important;
+    }
+
+    .header,
+    .header__backdrop,
+    .header__backdrop::after {
+        background: transparent !important;
+        background-image: none !important;
+    }
+
+    .header {
+        color: #000 !important;
+        border-bottom: 1px solid #ccc;
+        margin-bottom: 1rem !important;
+        padding-block: 1rem !important;
+    }
+
+    .header__name,
+    .header__role,
+    .header__summary {
+        color: #000 !important;
+    }
+
+    .header__photo-img {
+        border: 1px solid #999 !important;
+    }
+
+    .header__photo {
+        display: none !important;
+    }
+
+    .contact-row__icon {
+        display: none !important;
+    }
+
+    .contact-row {
+        gap: 0 !important;
+        border-color: #ccc !important;
+    }
+
+    .skill-row__track {
+        display: none !important;
+    }
+
+    .custom-bullets li::before {
+        background: none !important;
+        content: '•' !important;
+        color: #000 !important;
+        width: auto !important;
+        height: auto !important;
+        top: 0.15em !important;
+        font-weight: 700;
+    }
+
+    .app-main {
+        display: block !important;
+    }
+
+    .skills-toggle {
+        display: none !important;
+    }
+
+    .skills-card--levels-hidden .skill-row__pct {
+        display: inline !important;
+    }
+
+    .skills-card--levels-hidden .skill-row__head {
+        margin-bottom: 0 !important;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4 {
+        break-after: avoid;
+        page-break-after: avoid;
+        break-inside: avoid;
+        page-break-inside: avoid;
+    }
+
+    .header__role {
+        break-after: avoid;
+        page-break-after: avoid;
+    }
+
+    .experience-card,
+    .latest-projects-card,
+    .education-card,
+    .contact-card,
+    .skills-card,
+    .hobbies-card,
+    .header__inner {
+        break-inside: avoid;
+        page-break-inside: avoid;
+    }
+
+    .header__inner {
+        break-after: avoid;
+        page-break-after: avoid;
+    }
+
+    .custom-bullets li {
+        orphans: 3;
+        widows: 3;
+    }
+
+    .experience-card,
+    .latest-projects-card,
+    .education-card,
+    .contact-card,
+    .skills-card,
+    .hobbies-card {
+        box-shadow: none !important;
+        background: #fff !important;
+        background-image: none !important;
+        border: 1px solid #ccc !important;
+    }
+
+    .experience-card--featured,
+    .latest-projects-card--featured,
+    .education-card--featured {
+        border: 1px solid #ccc !important;
+        border-left: 3px solid #000 !important;
+    }
+
+    .contact-card {
+        border: 1px solid #ccc !important;
+        border-left: 3px solid #000 !important;
+    }
+}

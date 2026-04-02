@@ -1,0 +1,111 @@
+:host {
+    display: block;
+    width: 100%;
+}
+
+.header {
+    position: relative;
+    overflow: hidden;
+    margin: 0 0 clamp(1.25rem, 3vw, 1.75rem);
+    padding: clamp(2rem, 5vw, 3.25rem) var(--app-inline-pad, clamp(1rem, 4vw, 1.5rem));
+    background: #0f172a;
+    color: #f8fafc;
+}
+
+.header__backdrop {
+    position: absolute;
+    inset: 0;
+    background-image: url('../../assets/programming.jpg');
+    background-size: cover;
+    background-position: center;
+    opacity: 0.35;
+    pointer-events: none;
+}
+
+.header__backdrop::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        135deg,
+        rgba(15, 23, 42, 0.92) 0%,
+        rgba(30, 58, 138, 0.75) 45%,
+        rgba(15, 23, 42, 0.88) 100%
+    );
+}
+
+.header__inner {
+    position: relative;
+    z-index: 1;
+    display: grid;
+    gap: clamp(1.5rem, 4vw, 2.5rem);
+    align-items: center;
+    max-width: 72rem;
+    margin: 0 auto;
+
+    @media (min-width: 768px) {
+        grid-template-columns: minmax(0, 1fr) auto;
+        text-align: left;
+    }
+}
+
+.header__content {
+    text-align: center;
+
+    @media (min-width: 768px) {
+        text-align: left;
+    }
+}
+
+.header__name {
+    margin: 0 0 0.5rem;
+    font-size: clamp(1.65rem, 4vw, 2.35rem);
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+    color: #fff;
+}
+
+.header__role {
+    margin: 0 0 1rem;
+    font-size: clamp(0.8rem, 1.5vw, 0.95rem);
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #93c5fd;
+}
+
+.header__summary {
+    margin: 0;
+    max-width: 38rem;
+    margin-left: auto;
+    margin-right: auto;
+    font-size: clamp(0.9rem, 2vw, 1.05rem);
+    line-height: 1.65;
+    color: rgba(248, 250, 252, 0.88);
+
+    @media (min-width: 768px) {
+        margin-left: 0;
+        margin-right: 0;
+    }
+}
+
+.header__photo {
+    display: flex;
+    justify-content: center;
+
+    @media (min-width: 768px) {
+        justify-content: flex-end;
+    }
+}
+
+.header__photo-img {
+    width: clamp(140px, 38vw, 220px);
+    height: clamp(140px, 38vw, 220px);
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid rgba(255, 255, 255, 0.35);
+    box-shadow:
+        0 4px 24px rgba(0, 0, 0, 0.35),
+        0 0 0 1px rgba(255, 255, 255, 0.08);
+}

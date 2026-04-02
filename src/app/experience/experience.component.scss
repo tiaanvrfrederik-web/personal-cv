@@ -1,0 +1,96 @@
+.experience {
+    padding: 0 0 clamp(0.5rem, 2vw, 1rem);
+    max-width: 52rem;
+
+    > h2 {
+        margin-bottom: 1.25rem;
+        padding-bottom: 0.5rem;
+        border-bottom: 2px solid #e0e4e8;
+    }
+
+    .experience-list {
+        display: flex;
+        flex-direction: column;
+        gap: 1.25rem;
+    }
+
+    .experience-card {
+        margin: 0;
+        padding: 1.25rem 1.35rem;
+        background: linear-gradient(145deg, #fafbfc 0%, #f4f6f8 100%);
+        border: 1px solid #e2e6ea;
+        border-radius: 10px;
+        box-shadow: 0 2px 8px rgba(15, 23, 42, 0.06);
+
+        h3 {
+            font-size: 1.15rem;
+            line-height: 1.35;
+            color: #1a1a1a;
+            margin-bottom: 0.35rem;
+        }
+
+        .experience-meta {
+            font-size: 0.9rem;
+            color: #5c6570;
+            margin-bottom: 1rem;
+            font-weight: 500;
+        }
+
+        .custom-bullets {
+            list-style: none;
+            padding-left: 0;
+            margin: 0;
+
+            li {
+                position: relative;
+                padding-left: 1.5rem;
+                margin: 0.55rem 0;
+                line-height: 1.55;
+                color: #3a4047;
+
+                &:first-child {
+                    margin-top: 0;
+                }
+
+                &:last-child {
+                    margin-bottom: 0;
+                }
+
+                &::before {
+                    content: '';
+                    position: absolute;
+                    left: 0;
+                    top: 0.4em;
+                    width: 0.85rem;
+                    height: 0.85rem;
+                    background: url('../../assets/coding.svg') no-repeat center / contain;
+                }
+            }
+        }
+    }
+
+    .experience-card--featured {
+        border-left: 4px solid #2563eb;
+        background: linear-gradient(145deg, #f8fafc 0%, #f1f5f9 100%);
+    }
+
+    .role-block {
+        margin-top: 1.15rem;
+        padding-top: 1.15rem;
+        border-top: 1px solid #e2e6ea;
+
+        &:first-of-type {
+            margin-top: 0.25rem;
+            padding-top: 0;
+            border-top: none;
+        }
+
+        h4 {
+            font-size: 0.95rem;
+            font-weight: 700;
+            color: #1e293b;
+            margin-bottom: 0.65rem;
+            letter-spacing: 0.02em;
+        }
+    }
+}
